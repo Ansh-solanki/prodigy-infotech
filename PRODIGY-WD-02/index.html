@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Stopwatch</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div class="overlay"></div>
+    
+    <div class="brand">
+        <h1>focus</h1>
+        <p>digital stopwatch</p>
+    </div>
+    
+    <div class="stopwatch-container">
+        <div class="time-display">
+            <div class="main-time" id="mainTime">00:00</div>
+            <div class="current-label">Current: <span id="currentTime">00:00</span></div>
+        </div>
+        
+        <div class="controls">
+            <button id="startBtn" class="btn start-btn">Start</button>
+            <button id="lapBtn" class="btn lap-btn">Lap</button>
+            <button id="resetBtn" class="btn reset-btn">Reset</button>
+        </div>
+        
+        <div class="lap-times" id="lapTimes"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
